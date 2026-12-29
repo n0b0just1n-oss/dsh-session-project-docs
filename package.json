@@ -1,0 +1,51 @@
+{
+  "name": "dsh-session-project-docs",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin that maintains one Markdown project-knowledge document per chat session after every completed turn.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "markdown",
+    "ima",
+    "knowledge-base",
+    "project-documentation"
+  ],
+  "engines": {
+    "node": ">=22.19",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n0b0just1n-oss/dsh-session-project-docs.git"
+  },
+  "homepage": "https://github.com/n0b0just1n-oss/dsh-session-project-docs#readme",
+  "bugs": {
+    "url": "https://github.com/n0b0just1n-oss/dsh-session-project-docs/issues"
+  }
+}

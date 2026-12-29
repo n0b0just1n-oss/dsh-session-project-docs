@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project knowledge docs",
+    "description": "Maintains one local Markdown project-knowledge document per chat session for manual import into ima. After each normally completed turn with visible text, a model call merges the knowledge used, completed work, key decisions, file references, and unverified items into the same file. Documents go to DSH-ima-notes under your Documents folder by default. Each update usually makes one extra model request and retries retryable failures according to config (at most 3 requests by default). A failed refinement keeps a visible-transcript excerpt and is merged only after a later successful extraction that actually includes it in budget (up to 12 pending turns; failures or budget limits keep it pending). The plugin does not upload to ima or modify source code."
+  }
+}
